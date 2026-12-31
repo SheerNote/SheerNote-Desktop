@@ -81,7 +81,10 @@
 
 ## 下载哪个版本（独立版 / 精简版）
 
-到 [Releases](../../releases) 下载最新的 `4.2.3`，两个包**功能完全一致**，区别只在是否自带 .NET 运行时：
+到 [Releases](../../releases/latest) 下载最新的 `4.2.3`，两个包**功能完全一致**，区别只在是否自带 .NET 运行时：
+
+- **独立版** → [`SheerNote-4.2.3-portable-x64.zip`](../../releases/download/v4.2.3/SheerNote-4.2.3-portable-x64.zip)（≈ 61 MB）
+- **精简版** → [`SheerNote-4.2.3-lite-x64.zip`](../../releases/download/v4.2.3/SheerNote-4.2.3-lite-x64.zip)（≈ 0.5 MB）
 
 | | 独立版 | 精简版 |
 |---|---|---|
