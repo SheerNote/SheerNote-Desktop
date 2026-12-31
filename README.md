@@ -32,7 +32,7 @@
 ## 长什么样
 
 <p align="center">
-  <img src="shot-hero.png" alt="清笺 · 液态玻璃 深色 / 浅色" width="920">
+  <img src="https://raw.githubusercontent.com/2725246639-cmd/SheerNote-Desktop/main/shot-hero.png" alt="清笺 · 液态玻璃 深色 / 浅色" width="920">
 </p>
 
 <p align="center"><sub>同一份数据、同一张壁纸，只换主题：左深右浅。玻璃背后实时取样桌面，透出来的就是你自己那张壁纸；圆角、发丝描边、柔光全是画出来的，没有系统标题栏。</sub></p>
@@ -54,13 +54,13 @@
 - **顺延**：昨天没做完的，第二天自动带到今天（设置里可关）
 
 <p align="center">
-  <img src="shot-window.png" alt="日历与今日计划" width="330">
+  <img src="https://raw.githubusercontent.com/2725246639-cmd/SheerNote-Desktop/main/shot-window.png" alt="日历与今日计划" width="330">
 </p>
 
 <p align="center"><sub>月历 + 今日计划。未分组与「工作 / 生活 / 学习」三个编组各自带 `已完成/总数` 计数，编组可折叠。</sub></p>
 
 <p align="center">
-  <img src="shot-fold.png" alt="收起日历" width="330">
+  <img src="https://raw.githubusercontent.com/2725246639-cmd/SheerNote-Desktop/main/shot-fold.png" alt="收起日历" width="330">
 </p>
 
 <p align="center"><sub>收起日历之后：月历整体让位，标题收成「12月31日 周四」，计划清单拿到整窗的高度。</sub></p>
@@ -78,7 +78,7 @@
 右键任意一条计划，就地弹出「计划管理」小窗：改内容、点颜色、换编组都在这一块里完成，贴着鼠标出现、点外面即收，不占列表。
 
 <p align="center">
-  <img src="shot-menu.png" alt="右键计划 · 计划管理面板" width="560">
+  <img src="https://raw.githubusercontent.com/2725246639-cmd/SheerNote-Desktop/main/shot-menu.png" alt="右键计划 · 计划管理面板" width="560">
 </p>
 
 <p align="center"><sub>右键「整理季度复盘要点」弹出的计划管理面板：计划内容可直接改，下面一排 8 色标记，再下面是编组胶囊（默认组 / 工作 / 生活），改完点外面收起。</sub></p>
@@ -94,7 +94,7 @@
 - 随手记名称可自定义（设置里改），比如换成「灵感」「摘抄」
 
 <p align="center">
-  <img src="shot-memo.png" alt="随手记窗口" width="360">
+  <img src="https://raw.githubusercontent.com/2725246639-cmd/SheerNote-Desktop/main/shot-memo.png" alt="随手记窗口" width="360">
 </p>
 
 <p align="center"><sub>随手记窗口：一条一行、自动折行，底部常驻「＋ 记一条…」输入行。</sub></p>
@@ -107,7 +107,7 @@
 - **亚克力板**：白 / 黑 / 红 / 绿 / 蓝 / 黄 / 紫七色 + 自定义取色，阶梯通透度，**实底磨砂、不透壁纸**
 
 <p align="center">
-  <img src="shot-colors.png" alt="亚克力板七色" width="900">
+  <img src="https://raw.githubusercontent.com/2725246639-cmd/SheerNote-Desktop/main/shot-colors.png" alt="亚克力板七色" width="900">
 </p>
 
 <p align="center"><sub>亚克力板七色一张看完：白 / 黑 / 红 / 绿 / 蓝 / 黄 / 紫。实底磨砂、不透壁纸，色阶由通透度阶梯控制；液态玻璃的深 / 浅两套见开头首图。</sub></p>
@@ -128,7 +128,7 @@
 - **回收站与数据备份**：直接进资料库
 
 <p align="center">
-  <img src="shot-settings.png" alt="设置面板" width="360">
+  <img src="https://raw.githubusercontent.com/2725246639-cmd/SheerNote-Desktop/main/shot-settings.png" alt="设置面板" width="360">
 </p>
 
 <p align="center"><sub>设置面板与主窗同材质同圆角：材质、通透度、模糊半径、拖动卡片、面板透明度、置底、顺延、动效、名称，一页全在。</sub></p>
@@ -143,7 +143,7 @@
 - **撤销**：`Ctrl + Z` 的完整历史在这里，可以连着往回退
 
 <p align="center">
-  <img src="shot-library.png" alt="资料库 · 数据与备份" width="430">
+  <img src="https://raw.githubusercontent.com/2725246639-cmd/SheerNote-Desktop/main/shot-library.png" alt="资料库 · 数据与备份" width="430">
 </p>
 
 <p align="center"><sub>资料库独立成窗、不叠在主窗上：「数据与备份」页显示数据实际存放路径与最近写入时间，下面是立即保存 / 完整备份 / 导出 Markdown / 恢复。</sub></p>
