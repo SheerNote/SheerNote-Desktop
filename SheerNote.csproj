@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>SheerNote</AssemblyName>
+    <RootNamespace>SheerNote</RootNamespace>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <StartupObject>SheerNote.Program</StartupObject>
+    <Version>4.2.3</Version>
+    <Product>清笺 SheerNote</Product>
+    <AssemblyTitle>清笺 SheerNote</AssemblyTitle>
+    <FileVersion>4.2.3.0</FileVersion>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <DebugType>none</DebugType>
+    <NoWarn>WPF0001</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="app.ico" />
+    <InternalsVisibleTo Include="Spec" />
+  </ItemGroup>
+
+</Project>
+
+
+
+
+
+
+
+
+

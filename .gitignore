@@ -1,0 +1,15 @@
+# 构建产物
+bin/
+obj/
+publish/
+publish_lite/
+
+# 本地数据（含个人计划与随手记，绝不入库）
+data/
+
+# 调试日志
+*.log
+
+# IDE
+.vs/
+*.user
