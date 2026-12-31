@@ -81,9 +81,12 @@
 
 从左到右：液态玻璃浅色 / 液态玻璃深色 / 亚克力板蓝 / 亚克力板红。玻璃背后实时取样壁纸，越通透越"透"；亚克力板是实底，七色可选、不透壁纸。
 
-| 设置 | 资料库 · 查找 |
-|---|---|
-| <img src="shot-settings.png" alt="设置面板" width="300"> | <img src="shot-library.png" alt="资料库查找页" width="300"> |
+<p align="center">
+  <img src="shot-settings.png" alt="设置面板" width="300">
+  <img src="shot-library.png" alt="资料库查找页" width="300">
+</p>
+
+<p align="center"><sub>左：设置面板（材质、通透度、模糊、动效、面板透明度）。右：资料库「查找」页，可按关键字符筛。</sub></p>
 
 > 截图为 4.2.3 演示数据。深浅色切换、通透度、模糊半径、拖动卡片幅度、面板透明度都在设置里实时可调；资料库可按关键字 / 重点 / 颜色筛，并支持搜索、回收站与 JSON 备份。
 
